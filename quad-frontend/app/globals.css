@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary-black: #020202;
+  --color-primary-light: #e4e4e4;
+}
+
+body {
+  background-color: var(--color-primary-black);
+  color: var(--color-primary-light);
+}
