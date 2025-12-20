@@ -1,9 +1,10 @@
 import React from "react";
+import ScanClient from "./ScanClient";
 
 const Scan = () => {
   return (
-    <main className="min-h-screen flex items-center justify-center">
-      <p className="text-neutral-400 text-sm">Scan page (UI coming next)</p>
+    <main>
+      <ScanClient />
     </main>
   );
 };
